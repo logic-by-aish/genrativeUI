@@ -1,0 +1,12 @@
+node_modules/
+.next/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+venv/
+backend/.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

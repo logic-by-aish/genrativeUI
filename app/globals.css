@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pwc-red: #E03B24;
+  --color-pwc-red-dark: #B22D1A;
+  --color-pwc-red-light: #F9E8E6;
+  --color-pwc-black: #1A1A1A;
+  --color-pwc-gray-dark: #474747;
+  --color-pwc-gray-mid: #CCCCCC;
+  --color-pwc-gray-light: #F5F5F5;
+  --color-pwc-white: #FFFFFF;
+}
+
+:root {
+  --pwc-red: #E03B24;
+  --pwc-red-dark: #B22D1A;
+  --pwc-red-light: #F9E8E6;
+  --pwc-black: #1A1A1A;
+  --pwc-gray-dark: #474747;
+  --pwc-gray-mid: #CCCCCC;
+  --pwc-gray-light: #F5F5F5;
+  --pwc-white: #FFFFFF;
+}
+
+body {
+  background-color: var(--pwc-white);
+  color: var(--pwc-black);
+}
